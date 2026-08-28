@@ -1,4 +1,4 @@
-# Cardiovascular Disease Risk Factors Analysis - Statistical Project
+# Cardiovascular Disease Risk Factors Analysis - Statistical Project (SM-Project-1)
 
 ## Project Overview
 This repository contains a comprehensive statistical analysis project aimed at identifying and evaluating the factors influencing cardiovascular diseases [cite: 3]. The project utilizes descriptive and inferential statistical methods applied via IBM SPSS Statistics [cite: 3].
